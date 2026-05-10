@@ -1,0 +1,11 @@
+{
+  "name": "Memos",
+  "image": "neosmemo/memos@sha256:2cf28cb565a5d57798a1d5d68f77ca580d9c9686e4f54a13e11144a523a6e045",
+  "remoteUser": "root",
+  "containerEnv": {},
+  "forwardPorts": [5230],
+  "portsAttributes": {
+    "5230": { "label": "Memos", "onAutoForward": "openBrowser" }
+  },
+  "postStartCommand": "cd /var/opt/memos && nohup /usr/local/memos/entrypoint.sh /usr/local/memos/memos > /tmp/memos.log 2>&1 &"
+}
